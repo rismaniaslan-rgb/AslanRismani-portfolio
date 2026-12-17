@@ -1,0 +1,354 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aslan Rismani - Portfolio</title>
+    <meta name="description" content="Portfolio of Aslan Rismani — Software Engineering student, web developer, 3D printing enthusiast.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+    <!-- Animated background layers -->
+    <div class="bg-layer">
+        <div class="noise"></div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Aslan Rismani</a>
+            <ul class="nav-links">
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="section hero-section">
+        <div class="container glass-card hero-card">
+            <div class="hero-layout">
+
+                <!-- Hero Text Content -->
+                <div class="hero-content">
+                    <span class="hero-tag">Software Engineer & Web Developer</span>
+                    <h1 class="hero-name">Aslan Rismani</h1>
+                    <p class="hero-subtitle">
+                        Graduated Bachelor degree program in Computer Science with strong interest in software and website development
+                        specially intelligent systems. Experienced in programming with
+                        C#, C++, Python and Arduino projects. Highly motivated to continue research-oriented studies
+                        in Computer Engineering at the MSc level.
+                    </p>
+                    <div class="hero-meta">
+                        <span>Tabriz, Iran</span>
+                        <span>+98 938-806-2952</span>
+                        <span>rismani.aslan@gmail.com</span>
+                        <a href="https://www.linkedin.com/in/aslanrismani"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-linkedin">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <span>Born: 04/25/2001</span>
+                    </div>
+                </div>
+
+                <!-- Profile Picture (now properly inside .hero-layout) -->
+                <div class="profile-wrapper">
+                    <div class="profile-circle">
+                        <img src="images/AslanRismani.profile.png"
+                             alt="Aslan Rismani profile photo"
+                             onerror="this.parentElement.classList.add('fallback');">
+                        <span class="profile-fallback-text">AR</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+
+            <div class="glass-card exp-card">
+                <div class="exp-header">
+                    <div>
+                        <h3>Software Engineer and Website Development</h3>
+                        <span class="exp-company">Freelance</span>
+                    </div>
+                    <span class="exp-date">October 2025 – Present</span>
+                </div>
+                <ul class="exp-details">
+                    <li>
+                        Experiencing new skills and techniques in programming field. As shown in the <a href="#projects" class="contact-link">projects</a> section below, finishing fully functional and systematic based websites are recorded in my portfolio.
+                    </li>
+                    <li>I was able to achieve my skills facing different oppurtunities while challenging myself to create inovative ways to provide comfort for business managers.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card exp-card">
+                <div class="exp-header">
+                    <div>
+                        <h3>Video Editor &amp; Content Creator</h3>
+                        <span class="exp-company">Demir Content Development</span>
+                    </div>
+                    <span class="exp-date">Jul 2023 – Mar 2024</span>
+                </div>
+                <ul class="exp-details">
+                    <li>Developed and published media for YouTube and Instagram to advertise a metaverse-based English language learning game.</li>
+                    <li>Led a team of 3 (Graphic Designer, Admin, Animator) to efficiently achieve content goals ahead of schedule.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card exp-card">
+                <div class="exp-header">
+                    <div>
+                        <h3>3D Printing Workshop (Co-operative)</h3>
+                        <span class="exp-company">Tabriz, Iran - www.preastic.ir</span>
+                    </div>
+                    <span class="exp-date">Dec 2024 – Present</span>
+                </div>
+                <ul class="exp-details">
+                    <li>Established a 3D printing farm producing useful items from recycled PET filament made from discarded plastic bottles.</li>
+                    <li>Grew the operation from a single printer to a custom four-machine setup.</li>
+                    <li>Achieved strong sales while making a meaningful effect on environment by upcycling plastic waste.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card exp-card">
+                <div class="exp-header">
+                    <div>
+                        <h3>Triathlon &amp; Paratriathlon Technical Official</h3>
+                        <span class="exp-company">Iran Triathlon Federation</span>
+                    </div>
+                    <span class="exp-date">Oct 2022 – Present</span>
+                </div>
+                <ul class="exp-details">
+                    <li>Participated in national and international events as Chief, Assistant and Volunteer Technical Official.</li>
+                    <li>Ensured fair play and technical compliance across seasonal Triathlon and Duathlon competitions.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+
+            <div class="glass-card edu-card">
+                <div class="edu-header">
+                    <div>
+                        <h3>Bachelor of Software Engineering</h3>
+                        <span class="edu-institution">Islamic Azad University of Tabriz</span>
+                    </div>
+                    <span class="edu-date">Sep 2023 – Jun 2026</span>
+                </div>
+                <p><strong>GPA:</strong> 3.70 (16.19 / 20)</p>
+                <p><strong>Relevant Courses:</strong> C# (.NET), Computer Networks, Arena Simulation, Software Engineering, C++, JavaScript Fundamentals</p>
+            </div>
+
+            <div class="glass-card edu-card">
+                <div class="edu-header">
+                    <div>
+                        <h3>Associate Degree in Computer Software</h3>
+                        <span class="edu-institution">Islamic Azad University of Tabriz</span>
+                    </div>
+                    <span class="edu-date">Sep 2019 – Feb 2023</span>
+                </div>
+                <p><strong>GPA:</strong> 3.11 (14.53 / 20)</p>
+                <p><strong>Relevant Courses:</strong> Basics of C++, Python Fundamentals, Visual Basic, Networking</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="projects-grid">
+                <div class="glass-card project-card">
+                    <h3>Vaziwr Studio (Photography)</h3>
+                    <p class="project-stack">C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS</p>
+                    <p>A system based on customer appointments, managing clients using admin profile, booking sections and admin side with variety of options. Using an interactive UI/UX for visual beauty and simplicity for client comfort. Accessible through
+                        <a href="https://www.vaziwr.ir/" target="_blank" rel="noopener" class="contact-link">VAZIWR studio.</a>
+                    </p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Business Website (3D Printing)</h3>
+                    <p class="project-stack">C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS</p>
+                    <p>Fully functional platform allowing clients to upload 3D files and receive instant price quotes. Including different sections for introducing the services. Active backgrounds that visually effect UI of the website. Status is currently live and operational.
+                        <a href="https://www.preastic.ir/" target="_blank" rel="noopener" class="contact-link">Preastic Website</a>
+                    </p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Vehicle Maintenance PWA</h3>
+                    <p class="project-stack">C# ASP.NET · SQLite · HTML · CSS · JS</p>
+                    <p>Algorithm-based application that calculates various vehicle component health (engine oil, brake pads, coolant, etc). Designed and delivered as personal university project.</p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Custom 3D Printing Machine</h3>
+                    <p class="project-stack">Arduino IDE · C++ · Blender</p>
+                    <p>Built a low-budget 3D printer from scratch, focusing on wiring electro-motors, power supply, LCD controller, and Arduino MEGA integration.</p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Athlete Registration App</h3>
+                    <p class="project-stack">C# · Windows Form Application · .NET</p>
+                    <p>CRUD application for triathlon athletes. Stores individual data securely and reduces paper usage during race events.</p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Simple Functional Windows Calculator</h3>
+                    <p class="project-stack">C# · Windows Form Application · .NET</p>
+                    <p>Supports basic and advanced operations with input validation, history tracking, and clear color-coded UI elements.</p>
+                </div>
+
+                <div class="glass-card project-card">
+                    <h3>Digital Clock System</h3>
+                    <p class="project-stack">Arduino IDE · C++</p>
+                    <p>Developed a digital clock with LCD display and time-adjustment buttons on a separate interpreter circuit board.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS & LANGUAGES SECTION -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills and Languages</h2>
+            <div class="skills-languages-grid">
+
+                <!-- Skills -->
+                <div class="glass-card skills-card">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span>C#</span><span>C++</span><span>Python</span>
+                        <span>JavaScript</span><span>HTML</span><span>CSS</span>
+                        <span>ASP.NET Core</span><span>SQL</span><span>Visual Studio</span><span>ICDL</span>
+                        <span>3D Printing</span><span>Video Editing</span><span>Photography</span>
+                    </div>
+                    <div style="margin-top: 1.5rem;">
+                        <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.7; margin-bottom: 0.5rem;">Soft Skills</h4>
+                        <div class="skill-tags">
+                            <span>Teamwork</span><span>Problem Solving</span>
+                            <span>Time Management</span><span>Creativity</span>
+                            <span>Environmentaly Friendly</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="glass-card languages-card">
+                    <h3>Languages</h3>
+                    <ul class="language-list">
+                        <li class="lang-item">
+                            <span class="lang-name">Azerbaijani</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 100%;"></div>
+                            </div>
+                            <span class="lang-level">Native</span>
+                        </li>
+                        <li class="lang-item">
+                            <span class="lang-name">Persian</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 100%;"></div>
+                            </div>
+                            <span class="lang-level">Native</span>
+                        </li>
+                        <li class="lang-item">
+                            <span class="lang-name">English</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 75%;"></div>
+                            </div>
+                            <span class="lang-level">B2.2 | IELTS 6.5</span>
+                        </li>
+                        <li class="lang-item">
+                            <span class="lang-name">Turkish</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 75%;"></div>
+                            </div>
+                            <span class="lang-level">B2</span>
+                        </li>
+                        <li class="lang-item">
+                            <span class="lang-name">German</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 55%;"></div>
+                            </div>
+                            <span class="lang-level">A2.2 - B1.1</span>
+                        </li>
+                        <li class="lang-item">
+                            <span class="lang-name">Italian</span>
+                            <div class="lang-bar-track">
+                                <div class="lang-bar-fill" style="width: 20%;"></div>
+                            </div>
+                            <span class="lang-level">A1 (Learning)</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTIVITIES & CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="glass-card contact-card">
+                <h2>Activities &amp; Interests</h2>
+                <p class="activities-text">
+                    Musical instruments player · Sports (Motorcycle riding, Triathlon) · Travel · Animal rights preservation
+                </p>
+                <hr class="contact-divider" />
+                <div class="contact-bottom">
+                    <p class="contact-email">rismani.aslan@gmail.com</p>
+                    <p class="contact-phone">+98 938-806-2952</p>
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/aslanrismani/" target="_blank" rel="noopener" class="contact-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://instagram.com/aslanrismani4real" target="_blank" rel="noopener" class="contact-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <!-- GitHub -->
+                    <a href="https://github.com/rismaniaslan-rgb" target="_blank" rel="noopener" class="contact-link" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                        </svg>
+                    </a>
+                    <!-- Telegram -->
+                    <a href="https://t.me/AslanRismani" target="_blank" rel="noopener" class="contact-link" aria-label="Telegram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    </a>
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/09388062952" target="_blank" rel="noopener" class="contact-link" aria-label="WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                </div>
+                <p class="copyright">&copy; 2026 Aslan Rismani. Made with 💖</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="site.js"></script>
+</body>
+</html>
