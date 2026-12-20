@@ -911,3 +911,301 @@ document.addEventListener('DOMContentLoaded', () => {
     updateSection();
 
 });
+/* ============================================================
+   PERSIAN / ENGLISH LANGUAGE SWITCHER
+   ============================================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const langToggle = document.getElementById('langToggle');
+    if (!langToggle) return;
+
+    const langLabel = langToggle.querySelector('.lang-current');
+    const htmlEl = document.documentElement;
+
+    /* ---------- Translation dictionary ---------- */
+    const translations = {
+        en: {
+            'nav.experience': 'Experience',
+            'nav.education': 'Education',
+            'nav.projects': 'Projects',
+            'nav.skills': 'Skills',
+            'nav.contact': 'Contact',
+
+            'hero.tag': 'Software Engineer & Web Developer',
+            'hero.name': 'Aslan Rismani',
+            'hero.subtitle': 'Graduated Bachelor degree program in Computer Science with strong interest in software and website development specially intelligent systems. Experienced in programming with C#, C++, Python and Arduino projects. Highly motivated to continue research-oriented studies in Computer Engineering at the MSc level.',
+            'hero.location': 'Tabriz, Iran',
+            'hero.phone': '+98 938-806-2952',
+            'hero.email': 'rismani.aslan@gmail.com',
+            'hero.born': '',
+            'hero.linkedin': 'LinkedIn',
+            'hero.copyEmail': 'Copy email',
+
+            'section.experience': 'Experience',
+            'section.education': 'Education',
+            'section.projects': 'Projects',
+            'section.skills': 'Skills and Languages',
+            'section.contact': 'Activities & Interests',
+
+            'exp1.title': 'Software Engineer and Website Development',
+            'exp1.company': 'Freelance',
+            'exp1.date': 'October 2025 – Present',
+            'exp1.detail1': 'Experiencing new skills and techniques in programming field. As shown in the projects section below, finishing fully functional and systematic based websites are recorded in my portfolio.',
+            'exp1.detail2': 'I was able to achieve my skills facing different oppurtunities while challenging myself to create inovative ways to provide comfort for business managers.',
+
+            'exp2.title': 'Video Editor & Content Creator',
+            'exp2.company': 'Demir Content Development',
+            'exp2.date': 'Jul 2023 – Mar 2024',
+            'exp2.detail1': 'Developed and published media for YouTube and Instagram to advertise a metaverse-based English language learning game.',
+            'exp2.detail2': 'Led a team of 3 (Graphic Designer, Admin, Animator) to efficiently achieve content goals ahead of schedule.',
+
+            'exp3.title': '3D Printing Workshop (Co-operative)',
+            'exp3.company': 'Tabriz, Iran - www.preastic.ir',
+            'exp3.date': 'Dec 2024 – Present',
+            'exp3.detail1': 'Established a 3D printing farm producing useful items from recycled PET filament made from discarded plastic bottles.',
+            'exp3.detail2': 'Grew the operation from a single printer to a custom four-machine setup.',
+            'exp3.detail3': 'Achieved strong sales while making a meaningful effect on environment by upcycling plastic waste.',
+
+            'exp4.title': 'Triathlon & Paratriathlon Technical Official',
+            'exp4.company': 'Iran Triathlon Federation',
+            'exp4.date': 'Oct 2022 – Present',
+            'exp4.detail1': 'Participated in national and international events as Chief, Assistant and Volunteer Technical Official.',
+            'exp4.detail2': 'Ensured fair play and technical compliance across seasonal Triathlon and Duathlon competitions.',
+
+            'edu1.title': 'Bachelor of Software Engineering',
+            'edu1.institution': 'Islamic Azad University of Tabriz',
+            'edu1.date': 'Sep 2023 – Jun 2026',
+            'edu1.gpa': 'GPA: 3.70 (16.19 / 20)',
+            'edu1.courses': 'Relevant Courses: C# (.NET), Computer Networks, Arena Simulation, Software Engineering, C++, JavaScript Fundamentals',
+
+            'edu2.title': 'Associate Degree in Computer Software',
+            'edu2.institution': 'Islamic Azad University of Tabriz',
+            'edu2.date': 'Sep 2019 – Feb 2023',
+            'edu2.gpa': 'GPA: 3.11 (14.53 / 20)',
+            'edu2.courses': 'Relevant Courses: Basics of C++, Python Fundamentals, Visual Basic, Networking',
+
+            'proj1.title': 'Vaziwr Studio (Photography)',
+            'proj1.stack': 'C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS',
+            'proj1.desc': 'A system based on customer appointments, managing clients using admin profile, booking sections and admin side with variety of options. Using an interactive UI/UX for visual beauty and simplicity for client comfort. Accessible through VAZIWR studio.',
+
+            'proj2.title': 'Business Website (3D Printing)',
+            'proj2.stack': 'C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS',
+            'proj2.desc': 'Fully functional platform allowing clients to upload 3D files and receive instant price quotes. Including different sections for introducing the services. Active backgrounds that visually effect UI of the website. Status is currently live and operational. Preastic Website',
+
+            'proj3.title': 'Vehicle Maintenance PWA',
+            'proj3.stack': 'C# ASP.NET · SQLite · HTML · CSS · JS',
+            'proj3.desc': 'Algorithm-based application that calculates various vehicle component health (engine oil, brake pads, coolant, etc). Designed and delivered as personal university project.',
+
+            'proj4.title': 'Custom 3D Printing Machine',
+            'proj4.stack': 'Arduino IDE · C++ · Blender',
+            'proj4.desc': 'Built a low-budget 3D printer from scratch, focusing on wiring electro-motors, power supply, LCD controller, and Arduino MEGA integration.',
+
+            'proj5.title': 'Athlete Registration App',
+            'proj5.stack': 'C# · Windows Form Application · .NET',
+            'proj5.desc': 'CRUD application for triathlon athletes. Stores individual data securely and reduces paper usage during race events.',
+
+            'proj6.title': 'Simple Functional Windows Calculator',
+            'proj6.stack': 'C# · Windows Form Application · .NET',
+            'proj6.desc': 'Supports basic and advanced operations with input validation, history tracking, and clear color-coded UI elements.',
+
+            'proj7.title': 'Digital Clock System',
+            'proj7.stack': 'Arduino IDE · C++',
+            'proj7.desc': 'Developed a digital clock with LCD display and time-adjustment buttons on a separate interpreter circuit board.',
+
+            'skills.technical': 'Technical Skills',
+            'skills.soft': 'Soft Skills',
+            'skills.software': 'Software',
+            'skills.softSkills': 'Soft Skills',
+            'skills.languages': 'Languages',
+
+            'lang.azerbaijani': 'Azerbaijani',
+            'lang.persian': 'Persian',
+            'lang.english': 'English',
+            'lang.turkish': 'Turkish',
+            'lang.german': 'German',
+            'lang.italian': 'Italian',
+            'lang.native': 'Native',
+            'lang.b2': 'B2',
+            'lang.a2b1': 'A2.2 - B1.1',
+            'lang.a1': 'A1 (Learning)',
+
+            'contact.activities': 'Activities & Interests',
+            'contact.activitiesText': 'Musical instruments player · Sports (Motorcycle riding, Triathlon) · Travel · Animal rights preservation',
+            'contact.email': 'rismani.aslan@gmail.com',
+            'contact.phone': '+98 938-806-2952',
+            'contact.copyright': '© 2026 Aslan Rismani. Made with 💖',
+
+            'footer.brand': 'Aslan Rismani',
+            'footer.navExperience': 'Experience',
+            'footer.navProjects': 'Projects',
+            'footer.navSkills': 'Skills',
+            'footer.navContact': 'Contact',
+            'footer.copy': '© 2026 · Built with HTML, CSS & JS'
+        },
+
+        fa: {
+            'nav.experience': 'تجربه‌ها',
+            'nav.education': 'تحصیلات',
+            'nav.projects': 'پروژه‌ها',
+            'nav.skills': 'مهارت‌ها',
+            'nav.contact': 'تماس',
+
+            'hero.tag': 'مهندس نرم‌افزار و توسعه وب',
+            'hero.name': 'اصلان ریسمانی',
+            'hero.subtitle': 'فارغ‌التحصیل مقطع کارشناسی رشته مهندسی نرم‌افزار با علاقه‌ی زیاد به توسعه نرم‌افزار و وب‌سایت، به‌ویژه سیستم‌های هوشمند. دارای تجربه در برنامه‌نویسی با C#، C++، Python و پروژه‌های آردوینو. بسیار مشتاق به ادامه تحصیل در مقطع کارشناسی ارشد مهندسی کامپیوتر با رویکرد پژوهشی.',
+            'hero.location': 'تبریز، ایران',
+            'hero.phone': '‎+98 938-806-2952',
+            'hero.email': 'rismani.aslan@gmail.com',
+            'hero.born': '',
+            'hero.linkedin': 'لینکدین',
+            'hero.copyEmail': 'کپی ایمیل',
+
+            'section.experience': 'تجربه‌ها',
+            'section.education': 'تحصیلات',
+            'section.projects': 'پروژه‌ها',
+            'section.skills': 'مهارت‌ها و زبان‌ها',
+            'section.contact': 'فعالیت‌ها و علایق',
+
+            'exp1.title': 'مهندس نرم‌افزار و توسعه وب‌سایت',
+            'exp1.company': 'فریلنس',
+            'exp1.date': 'اکتبر ۲۰۲۵ – اکنون',
+            'exp1.detail1': 'در حال کسب مهارت‌ها و تکنیک‌های جدید در حوزه برنامه‌نویسی. همان‌طور که در بخش پروژه‌ها در پایین مشاهده می‌شود، وب‌سایت‌های کاملاً کاربردی و سیستماتیک در نمونه‌کارهای من ثبت شده است.',
+            'exp1.detail2': 'توانستم مهارت‌های خود را با مواجهه با فرصت‌های مختلف ارتقا دهم و خودم را به ایجاد راه‌حل‌های نوآورانه برای راحتی مدیران کسب‌وکار به چالش بکشم.',
+
+            'exp2.title': 'تدوینگر ویدیو و تولیدکننده محتوا',
+            'exp2.company': 'Demir Content Development',
+            'exp2.date': 'جولای ۲۰۲۳ – مارس ۲۰۲۴',
+            'exp2.detail1': 'تولید و انتشار محتوا برای یوتیوب و اینستاگرام جهت تبلیغ یک بازی آموزش زبان انگلیسی مبتنی بر متاورس.',
+            'exp2.detail2': 'رهبری تیمی سه‌نفره (طراح گرافیک، مدیر، انیماتور) برای دستیابی کارآمد به اهداف محتوایی پیش از موعد مقرر.',
+
+            'exp3.title': 'کارگاه چاپ سه‌بعدی (تعاونی)',
+            'exp3.company': 'تبریز، ایران - www.preastic.ir',
+            'exp3.date': 'دسامبر ۲۰۲۴ – اکنون',
+            'exp3.detail1': 'راه‌اندازی یک مزرعه چاپ سه‌بعدی برای تولید اقلام کاربردی از فیلامنت PET بازیافتی ساخته‌شده از بطری‌های پلاستیکی دورریخته.',
+            'exp3.detail2': 'توسعه عملیات از یک پرینتر به یک راه‌اندازی سفارشی چهار دستگاهی.',
+            'exp3.detail3': 'دستیابی به فروش قوی همراه با تأثیر معنادار بر محیط‌زیست از طریق بازیافت زباله‌های پلاستیکی.',
+
+            'exp4.title': 'داور فنی سه‌گانه و پارا سه‌گانه',
+            'exp4.company': 'فدراسیون سه‌گانه ایران',
+            'exp4.date': 'اکتبر ۲۰۲۲ – اکنون',
+            'exp4.detail1': 'شرکت در رویدادهای ملی و بین‌المللی به عنوان داور ارشد، دستیار و داوطلب فنی.',
+            'exp4.detail2': 'تضمین بازی جوانمردانه و انطباق فنی در مسابقات فصلی سه‌گانه و دوگانه.',
+
+            'edu1.title': 'کارشناسی مهندسی نرم‌افزار',
+            'edu1.institution': 'دانشگاه آزاد اسلامی تبریز',
+            'edu1.date': 'سپتامبر ۲۰۲۳ – ژوئن ۲۰۲۶',
+            'edu1.gpa': 'معدل: ۳٫۷۰ (۱۶٫۱۹ از ۲۰)',
+            'edu1.courses': 'دروس مرتبط: C# (.NET)، شبکه‌های کامپیوتری، شبیه‌سازی آرنا، مهندسی نرم‌افزار، C++، مبانی جاوااسکریپت',
+
+            'edu2.title': 'کاردانی نرم‌افزار کامپیوتر',
+            'edu2.institution': 'دانشگاه آزاد اسلامی تبریز',
+            'edu2.date': 'سپتامبر ۲۰۱۹ – فوریه ۲۰۲۳',
+            'edu2.gpa': 'معدل: ۳٫۱۱ (۱۴٫۵۳ از ۲۰)',
+            'edu2.courses': 'دروس مرتبط: مبانی C++، مبانی Python، ویژوال بیسیک، شبکه‌ها',
+
+            'proj1.title': 'استودیو وازیور (عکاسی)',
+            'proj1.stack': 'C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS',
+            'proj1.desc': 'سیستمی مبتنی بر نوبت‌دهی مشتریان، مدیریت مشتریان با پروفایل مدیر، بخش‌های رزرو و سمت مدیر با گزینه‌های متنوع. استفاده از رابط کاربری تعاملی برای زیبایی بصری و سادگی راحتی مشتری. قابل دسترسی از طریق استودیو وازیور.',
+
+            'proj2.title': 'وب‌سایت کسب‌وکار (چاپ سه‌بعدی)',
+            'proj2.stack': 'C# ASP.NET (Razor Pages) · SQL · HTML · CSS · JS',
+            'proj2.desc': 'پلتفرم کاملاً کاربردی که به مشتریان امکان آپلود فایل‌های سه‌بعدی و دریافت قیمت فوری را می‌دهد. شامل بخش‌های مختلف برای معرفی خدمات. پس‌زمینه‌های فعال که بر رابط کاربری وب‌سایت تأثیر می‌گذارند. وضعیت فعلاً فعال و عملیاتی است. وب‌سایت Preastic',
+
+            'proj3.title': 'PWA نگهداری خودرو',
+            'proj3.stack': 'C# ASP.NET · SQLite · HTML · CSS · JS',
+            'proj3.desc': 'برنامه مبتنی بر الگوریتم که سلامت اجزای مختلف خودرو (روغن موتور، لنت ترمز، مایع خنک‌کننده و غیره) را محاسبه می‌کند. به عنوان پروژه دانشگاهی شخصی طراحی و ارائه شده است.',
+
+            'proj4.title': 'دستگاه چاپ سه‌بعدی سفارشی',
+            'proj4.stack': 'Arduino IDE · C++ · Blender',
+            'proj4.desc': 'ساخت یک پرینتر سه‌بعدی کم‌هزینه از صفر، با تمرکز بر سیم‌کشی الکتروموتورها، منبع تغذیه، کنترلر LCD و یکپارچه‌سازی آردوینو MEGA.',
+
+            'proj5.title': 'اپلیکیشن ثبت‌نام ورزشکاران',
+            'proj5.stack': 'C# · Windows Form Application · .NET',
+            'proj5.desc': 'برنامه CRUD برای ورزشکاران سه‌گانه. داده‌های فردی را به‌طور ایمن ذخیره می‌کند و مصرف کاغذ را در طول رویدادهای مسابقه کاهش می‌دهد.',
+
+            'proj6.title': 'ماشین‌حساب ساده و کاربردی ویندوز',
+            'proj6.stack': 'C# · Windows Form Application · .NET',
+            'proj6.desc': 'از عملیات پایه و پیشرفته با اعتبارسنجی ورودی، پیگیری تاریخچه و عناصر رابط کاربری رنگی شفاف پشتیبانی می‌کند.',
+
+            'proj7.title': 'سیستم ساعت دیجیتال',
+            'proj7.stack': 'Arduino IDE · C++',
+            'proj7.desc': 'ساخت یک ساعت دیجیتال با نمایشگر LCD و دکمه‌های تنظیم زمان روی یک برد مدار مفسر جداگانه.',
+
+            'skills.technical': 'مهارت‌های فنی',
+            'skills.soft': 'مهارت‌های نرم',
+            'skills.software': 'نرم‌افزار',
+            'skills.softSkills': 'مهارت‌های نرم',
+            'skills.languages': 'زبان‌ها',
+
+            'lang.azerbaijani': 'آذربایجانی',
+            'lang.persian': 'فارسی',
+            'lang.english': 'انگلیسی',
+            'lang.turkish': 'ترکی',
+            'lang.german': 'آلمانی',
+            'lang.italian': 'ایتالیایی',
+            'lang.native': 'زبان مادری',
+            'lang.b2': 'B2',
+            'lang.a2b1': 'A2.2 - B1.1',
+            'lang.a1': 'A1 (در حال یادگیری)',
+
+            'contact.activities': 'فعالیت‌ها و علایق',
+            'contact.activitiesText': 'نوازنده ساز · ورزش (موتورسواری، سه‌گانه) · سفر · حمایت از حقوق حیوانات',
+            'contact.email': 'rismani.aslan@gmail.com',
+            'contact.phone': '‎+98 938-806-2952',
+            'contact.copyright': '© ۲۰۲۶ اصلان ریسمانی. ساخته شده با 💖',
+
+            'footer.brand': 'اصلان ریسمانی',
+            'footer.navExperience': 'تجربه‌ها',
+            'footer.navProjects': 'پروژه‌ها',
+            'footer.navSkills': 'مهارت‌ها',
+            'footer.navContact': 'تماس',
+            'footer.copy': '© ۲۰۲۶ · ساخته شده با HTML، CSS و JS'
+        }
+    };
+
+    /* ---------- Core apply function ---------- */
+    const applyLanguage = (lang) => {
+        // 1. Set <html> attributes
+        htmlEl.lang = lang;
+        htmlEl.dir = lang === 'fa' ? 'rtl' : 'ltr';
+
+        // 2. Update the toggle label
+        if (langLabel) {
+            langLabel.textContent = lang === 'fa' ? 'FA' : 'EN';
+        }
+
+        // 3. Swap all translatable text
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            const value = translations[lang][key];
+            if (value !== undefined) {
+                el.textContent = value;
+            }
+        });
+
+        // 4. Swap HTML-bearing elements (links, bold, etc.)
+        document.querySelectorAll('[data-i18n-html]').forEach(el => {
+            const key = el.getAttribute('data-i18n-html');
+            const value = translations[lang][key];
+            if (value !== undefined) {
+                el.innerHTML = value;
+            }
+        });
+
+        // 5. Persist the choice
+        localStorage.setItem('portfolio-lang', lang);
+    };
+
+    /* ---------- Initialize ---------- */
+    const savedLang = localStorage.getItem('portfolio-lang') || 'en';
+    applyLanguage(savedLang);
+
+    /* ---------- Toggle handler ---------- */
+    langToggle.addEventListener('click', () => {
+        const current = htmlEl.lang === 'fa' ? 'fa' : 'en';
+        const next = current === 'fa' ? 'en' : 'fa';
+        applyLanguage(next);
+    });
+
+});

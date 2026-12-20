@@ -1654,3 +1654,126 @@ a.project-media:focus-visible {
         margin: -1.5rem -1.5rem 1.25rem;
     }
 }
+/* ============================================================
+   PERSIAN / RTL SUPPORT
+   ============================================================ */
+
+/* --- Font family when Persian is active --- */
+html[lang="fa"] body,
+html[lang="fa"] button,
+html[lang="fa"] input,
+html[lang="fa"] textarea {
+    font-family: 'Vazirmatn', 'Inter', sans-serif;
+}
+
+/* --- RTL direction --- */
+html[lang="fa"] {
+    direction: rtl;
+}
+
+html[lang="fa"] body {
+    text-align: right;
+}
+
+/* --- RTL layout adjustments for flex/grid containers --- */
+/* Most flex and grid layouts flip automatically with direction: rtl,
+   but a few need explicit help to stay visually balanced. */
+
+html[lang="fa"] .nav-container {
+    direction: rtl;
+}
+
+html[lang="fa"] .nav-links {
+    direction: rtl;
+}
+
+html[lang="fa"] .hero-layout {
+    direction: rtl;
+}
+
+html[lang="fa"] .hero-meta {
+    direction: rtl;
+}
+
+html[lang="fa"] .exp-header,
+html[lang="fa"] .edu-header {
+    direction: rtl;
+}
+
+html[lang="fa"] .contact-bottom {
+    direction: rtl;
+}
+
+html[lang="fa"] .footer-inner {
+    direction: rtl;
+}
+
+/* Ensure section titles stay left-aligned with the numbering badge
+   (the badge should still sit on the left side of the title) */
+html[lang="fa"] .section-title {
+    direction: rtl;
+    justify-content: flex-start;
+}
+
+/* Keep project card numbers on the right in RTL */
+html[lang="fa"] .project-card h3 {
+    direction: rtl;
+}
+
+/* Language toggle button */
+.lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 42px;
+    padding: 0 0.75rem;
+    margin-right: 0.5rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #e8f0fe;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    z-index: 1;
+}
+
+.lang-toggle:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.3);
+    color: #00d4ff;
+}
+
+.lang-toggle .lang-current {
+    line-height: 1;
+}
+
+/* On mobile, keep the toggle visible alongside the hamburger */
+@media (max-width: 768px) {
+    .lang-toggle {
+        margin-right: 0.35rem;
+        min-width: 42px;
+        padding: 0 0.55rem;
+        font-size: 0.72rem;
+    }
+}
+
+/* Persian-specific: slightly increase line-height for readability */
+html[lang="fa"] body {
+    line-height: 1.85;
+}
+
+html[lang="fa"] .exp-details li,
+html[lang="fa"] .project-card p {
+    line-height: 1.85;
+}
+
+/* Persian numbers: keep Latin numerals in code-like contexts */
+html[lang="fa"] .project-stack,
+html[lang="fa"] .lang-level {
+    font-family: 'Vazirmatn', 'Inter', monospace;
+}
