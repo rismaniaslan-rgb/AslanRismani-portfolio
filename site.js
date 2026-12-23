@@ -287,16 +287,20 @@ document.addEventListener('DOMContentLoaded', () => {
         { cmd: 'cat focus.txt',        out: 'web development · intelligent systems · embedded & 3D printing' },
         { cmd: 'ls projects/',         out: 'vaziwr-studio/  preastic/  vehicle-maintenance-pwa/  custom-3d-printer/' },
         { cmd: 'git log --oneline -1', out: 'a1f3c9d  portfolio: interactive edition' },
-        { cmd: 'echo "open to MSc research"', out: 'open to MSc research' }
+        { cmd: 'echo "open to MSc research"', out: 'open to MSc research' },
+        { cmd: 'contains - easteregg', out: 'try finding eastereggs and hidden messages in this cmd' }
     ];
 
     const TERMINAL_COMMANDS = {
-        help:     () => ['available: help · whoami · projects · skills · contact · clear'],
+        help:     () => ['available: help · whoami · projects · skills · contact · age · clear'],
+        easteregg:() => ['available: sudo · hack'],
         whoami:   () => ['aslan rismani — software engineering student'],
         projects: () => ['vaziwr-studio/', 'preastic/', 'vehicle-maintenance-pwa/', 'custom-3d-printer/', 'athlete-registration/'],
         skills:   () => ['c# · c++ · python · javascript · html · css · asp.net core · sql'],
         contact:  () => ['email: rismani.aslan@gmail.com', 'phone: +98 938-806-2952'],
         sudo:     () => ['permission denied — nice try 😄'],
+        hack:     () => ['Oh! You hacked my website 😰'],
+        age:      () => ['Born: 2001 - April - 25'],
         clear:    () => null
     };
 
@@ -451,7 +455,8 @@ document.addEventListener('DOMContentLoaded', () => {
         { text: '$ npm run build',           cls: 'cmd' },
         { text: '✔ build complete in 0.72s', cls: 'ok'  },
         { text: '$ ./launch.sh',             cls: 'cmd' },
-        { text: '→ hello, world',            cls: 'ok'  }
+        { text: '→ hello, world',            cls: 'ok'  },
+        { text: '# Welcome to my portfolio #', cls: 'ok'  }
     ];
 
     let bootFinished = false;
