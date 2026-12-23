@@ -927,6 +927,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         en: {
             'nav.experience': 'Experience',
+            'nav.technologies': 'Technologies',
             'nav.education': 'Education',
             'nav.projects': 'Projects',
             'nav.skills': 'Skills',
@@ -943,6 +944,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'Copy email',
 
             'section.experience': 'Experience',
+            'section.technologies': 'Technologies',
             'section.education': 'Education',
             'section.projects': 'Projects',
             'section.skills': 'Skills and Languages',
@@ -1046,6 +1048,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         fa: {
             'nav.experience': 'تجربه‌ها',
+            'nav.Technologies': 'تکنولوژی‌ها',
             'nav.education': 'تحصیلات',
             'nav.projects': 'پروژه‌ها',
             'nav.skills': 'مهارت‌ها',
@@ -1062,6 +1065,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'کپی ایمیل',
 
             'section.experience': 'تجربه‌ها',
+            'section.technologies': 'تکنولوژی‌هاا',
             'section.education': 'تحصیلات',
             'section.projects': 'پروژه‌ها',
             'section.skills': 'مهارت‌ها و زبان‌ها',
