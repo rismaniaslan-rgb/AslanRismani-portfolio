@@ -932,6 +932,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         en: {
             'nav.experience': 'Experience',
+            'nav.technologies': 'Technologies',
             'nav.education': 'Education',
             'nav.projects': 'Projects',
             'nav.skills': 'Skills',
@@ -1037,17 +1038,18 @@ document.addEventListener('DOMContentLoaded', () => {
             'lang.a1': 'A1 (Learning)',
 
             'contact.activities': 'Activities & Interests',
-            'contact.activitiesText': 'Musical instruments player · Sports (Motorcycle riding, Triathlon) · Travel · Animal rights preservation',
+            'contact.activitiesText': 'Musical instruments player · Sports (Motorcycle riding, Triathlon) · Travel',
             'contact.email': 'rismani.aslan@gmail.com',
             'contact.phone': '+98 938-806-2952',
             'contact.copyright': '© 2026 Aslan Rismani. Made with 💖',
 
             'footer.brand': 'Aslan Rismani',
             'footer.navExperience': 'Experience',
+            'footer.navTechnologies': 'Technologies',
             'footer.navProjects': 'Projects',
             'footer.navSkills': 'Skills',
             'footer.navContact': 'Contact',
-            'footer.copy': '© 2026 · Built with HTML, CSS & JS'
+            'footer.copy': '© 2026'
         },
 
         fa: {
@@ -1169,7 +1171,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'footer.navProjects': 'پروژه‌ها',
             'footer.navSkills': 'مهارت‌ها',
             'footer.navContact': 'تماس',
-            'footer.copy': '© ۲۰۲۶ · ساخته شده با HTML، CSS و JS'
+            'footer.copy': '© ۲۰۲۶'
         }
     };
 
