@@ -944,7 +944,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'Copy email',
 
             'section.experience': 'Experience',
-            'section.technologies': 'Technologies',
+            'section.technologies': 'Technologies & Tools',
             'section.education': 'Education',
             'section.projects': 'Projects',
             'section.skills': 'Skills and Languages',
@@ -1065,7 +1065,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'کپی ایمیل',
 
             'section.experience': 'تجربه‌ها',
-            'section.technologies': 'تکنولوژی‌هاا',
+            'section.technologies': 'تکنولوژی‌ها و ابزارها',
             'section.education': 'تحصیلات',
             'section.projects': 'پروژه‌ها',
             'section.skills': 'مهارت‌ها و زبان‌ها',
