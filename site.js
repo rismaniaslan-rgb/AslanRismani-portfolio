@@ -927,7 +927,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         en: {
             'nav.experience': 'Experience',
-            'nav.technologies': 'Technologies',
             'nav.education': 'Education',
             'nav.projects': 'Projects',
             'nav.skills': 'Skills',
@@ -944,7 +943,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'Copy email',
 
             'section.experience': 'Experience',
-            'section.technologies': 'Technologies & Tools',
+            'section.technologies': 'Technologies and Tools',
             'section.education': 'Education',
             'section.projects': 'Projects',
             'section.skills': 'Skills and Languages',
@@ -974,7 +973,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'exp4.date': 'Oct 2022 – Present',
             'exp4.detail1': 'Participated in national and international events as Chief, Assistant and Volunteer Technical Official.',
             'exp4.detail2': 'Ensured fair play and technical compliance across seasonal Triathlon and Duathlon competitions.',
-
+            
             'edu1.title': 'Bachelor of Software Engineering',
             'edu1.institution': 'Islamic Azad University of Tabriz',
             'edu1.date': 'Sep 2023 – Jun 2026',
@@ -1048,7 +1047,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         fa: {
             'nav.experience': 'تجربه‌ها',
-            'nav.Technologies': 'تکنولوژی‌ها',
+            'nav.technologies': 'تکنولوژی',
             'nav.education': 'تحصیلات',
             'nav.projects': 'پروژه‌ها',
             'nav.skills': 'مهارت‌ها',
@@ -1065,7 +1064,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'hero.copyEmail': 'کپی ایمیل',
 
             'section.experience': 'تجربه‌ها',
-            'section.technologies': 'تکنولوژی‌ها و ابزارها',
+            'section.technologies': 'تکنولوژی‌ و ابزارها',
             'section.education': 'تحصیلات',
             'section.projects': 'پروژه‌ها',
             'section.skills': 'مهارت‌ها و زبان‌ها',
@@ -1078,7 +1077,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'exp1.detail2': 'توانستم مهارت‌های خود را با مواجهه با فرصت‌های مختلف ارتقا دهم و خودم را به ایجاد راه‌حل‌های نوآورانه برای راحتی مدیران کسب‌وکار به چالش بکشم.',
 
             'exp2.title': 'تدوینگر ویدیو و تولیدکننده محتوا',
-            'exp2.company': 'Demir Content Development',
+            'exp2.company': 'شرکت توسعه محتوا دمیر',
             'exp2.date': 'جولای ۲۰۲۳ – مارس ۲۰۲۴',
             'exp2.detail1': 'تولید و انتشار محتوا برای یوتیوب و اینستاگرام جهت تبلیغ یک بازی آموزش زبان انگلیسی مبتنی بر متاورس.',
             'exp2.detail2': 'رهبری تیمی سه‌نفره (طراح گرافیک، مدیر، انیماتور) برای دستیابی کارآمد به اهداف محتوایی پیش از موعد مقرر.',
@@ -1154,13 +1153,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'lang.a1': 'A1 (در حال یادگیری)',
 
             'contact.activities': 'فعالیت‌ها و علایق',
-            'contact.activitiesText': 'نوازنده ساز · ورزش (موتورسواری، سه‌گانه) · سفر · حمایت از حقوق حیوانات',
+            'contact.activitiesText': 'نوازنده ساز · ورزش (موتورسواری، سه‌گانه) · سفر',
             'contact.email': 'rismani.aslan@gmail.com',
             'contact.phone': '‎+98 938-806-2952',
             'contact.copyright': '© ۲۰۲۶ اصلان ریسمانی. ساخته شده با 💖',
 
             'footer.brand': 'اصلان ریسمانی',
             'footer.navExperience': 'تجربه‌ها',
+            'footer.navTechnologies': 'تکنولوژی',
             'footer.navProjects': 'پروژه‌ها',
             'footer.navSkills': 'مهارت‌ها',
             'footer.navContact': 'تماس',
