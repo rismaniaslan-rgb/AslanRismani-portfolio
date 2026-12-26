@@ -1004,21 +1004,25 @@ document.addEventListener('DOMContentLoaded', () => {
             'proj3.stack': 'C# ASP.NET · SQLite · HTML · CSS · JS',
             'proj3.desc': 'Algorithm-based application that calculates various vehicle component health (engine oil, brake pads, coolant, etc). Designed and delivered as personal university project.',
 
-            'proj4.title': 'Custom 3D Printing Machine',
-            'proj4.stack': 'Arduino IDE · C++ · Blender',
-            'proj4.desc': 'Built a low-budget 3D printer from scratch, focusing on wiring electro-motors, power supply, LCD controller, and Arduino MEGA integration.',
+            'proj4.title': 'WALTON Barber Shop Webpage',
+            'proj4.stack': 'HTML · CSS · JS',
+            'proj4.desc': 'An small scale webpage which is connected to a QR Code, 3D printed on a business card designed for the barber shop to provide better interaction with customers. The webpage is running locally on GitHub IO pages section.',
 
-            'proj5.title': 'Athlete Registration App',
-            'proj5.stack': 'C# · Windows Form Application · .NET',
-            'proj5.desc': 'CRUD application for triathlon athletes. Stores individual data securely and reduces paper usage during race events.',
+            'proj5.title': 'Custom 3D Printing Machine',
+            'proj5.stack': 'Arduino IDE · C++ · Blender',
+            'proj5.desc': 'Built a low-budget 3D printer from scratch, focusing on wiring electro-motors, power supply, LCD controller, and Arduino MEGA integration.',
 
-            'proj6.title': 'Simple Functional Windows Calculator',
+            'proj6.title': 'Athlete Registration App',
             'proj6.stack': 'C# · Windows Form Application · .NET',
-            'proj6.desc': 'Supports basic and advanced operations with input validation, history tracking, and clear color-coded UI elements.',
+            'proj6.desc': 'CRUD application for triathlon athletes. Stores individual data securely and reduces paper usage during race events.',
 
-            'proj7.title': 'Digital Clock System',
-            'proj7.stack': 'Arduino IDE · C++',
-            'proj7.desc': 'Developed a digital clock with LCD display and time-adjustment buttons on a separate interpreter circuit board.',
+            'proj7.title': 'Simple Functional Windows Calculator',
+            'proj7.stack': 'C# · Windows Form Application · .NET',
+            'proj7.desc': 'Supports basic and advanced operations with input validation, history tracking, and clear color-coded UI elements.',
+
+            'proj8.title': 'Digital Clock System',
+            'proj8.stack': 'Arduino IDE · C++',
+            'proj8.desc': 'Developed a digital clock with LCD display and time-adjustment buttons on a separate interpreter circuit board.',
 
             'skills.technical': 'Technical Skills',
             'skills.soft': 'Soft Skills',
@@ -1126,21 +1130,25 @@ document.addEventListener('DOMContentLoaded', () => {
             'proj3.stack': 'C# ASP.NET · SQLite · HTML · CSS · JS',
             'proj3.desc': 'برنامه مبتنی بر الگوریتم که سلامت اجزای مختلف خودرو (روغن موتور، لنت ترمز، مایع خنک‌کننده و غیره) را محاسبه می‌کند. به عنوان پروژه دانشگاهی شخصی طراحی و ارائه شده است.',
 
-            'proj4.title': 'دستگاه چاپ سه‌بعدی سفارشی',
-            'proj4.stack': 'Arduino IDE · C++ · Blender',
-            'proj4.desc': 'ساخت یک پرینتر سه‌بعدی کم‌هزینه از صفر، با تمرکز بر سیم‌کشی الکتروموتورها، منبع تغذیه، کنترلر LCD و یکپارچه‌سازی آردوینو MEGA.',
+            'proj4.title': 'صفحه وب پیرایشگاه والتون',
+            'proj4.stack': 'HTML · CSS · JS',
+            'proj4.desc': 'صفحه وب با مقیاس کوچک که به یک کیو آر کد متصل شده است، پرینت سه‌بعدی شده بر روی کارت ویزیت طراحی شده برای ارتباط موثر با مشتریان. این صفحه وب در بخش صفحات گیت‌هاب راه‌اندازی شده است.',
+            
+            'proj5.title': 'دستگاه چاپ سه‌بعدی سفارشی',
+            'proj5.stack': 'Arduino IDE · C++ · Blender',
+            'proj5.desc': 'ساخت یک پرینتر سه‌بعدی کم‌هزینه از صفر، با تمرکز بر سیم‌کشی الکتروموتورها، منبع تغذیه، کنترلر LCD و یکپارچه‌سازی آردوینو MEGA.',
 
-            'proj5.title': 'اپلیکیشن ثبت‌نام ورزشکاران',
-            'proj5.stack': 'C# · Windows Form Application · .NET',
-            'proj5.desc': 'برنامه CRUD برای ورزشکاران سه‌گانه. داده‌های فردی را به‌طور ایمن ذخیره می‌کند و مصرف کاغذ را در طول رویدادهای مسابقه کاهش می‌دهد.',
-
-            'proj6.title': 'ماشین‌حساب ساده و کاربردی ویندوز',
+            'proj6.title': 'اپلیکیشن ثبت‌نام ورزشکاران',
             'proj6.stack': 'C# · Windows Form Application · .NET',
-            'proj6.desc': 'از عملیات پایه و پیشرفته با اعتبارسنجی ورودی، پیگیری تاریخچه و عناصر رابط کاربری رنگی شفاف پشتیبانی می‌کند.',
+            'proj6.desc': 'برنامه CRUD برای ورزشکاران سه‌گانه. داده‌های فردی را به‌طور ایمن ذخیره می‌کند و مصرف کاغذ را در طول رویدادهای مسابقه کاهش می‌دهد.',
 
-            'proj7.title': 'سیستم ساعت دیجیتال',
-            'proj7.stack': 'Arduino IDE · C++',
-            'proj7.desc': 'ساخت یک ساعت دیجیتال با نمایشگر LCD و دکمه‌های تنظیم زمان روی یک برد مدار مفسر جداگانه.',
+            'proj7.title': 'ماشین‌حساب ساده و کاربردی ویندوز',
+            'proj7.stack': 'C# · Windows Form Application · .NET',
+            'proj7.desc': 'از عملیات پایه و پیشرفته با اعتبارسنجی ورودی، پیگیری تاریخچه و عناصر رابط کاربری رنگی شفاف پشتیبانی می‌کند.',
+
+            'proj8.title': 'سیستم ساعت دیجیتال',
+            'proj8.stack': 'Arduino IDE · C++',
+            'proj8.desc': 'ساخت یک ساعت دیجیتال با نمایشگر LCD و دکمه‌های تنظیم زمان روی یک برد مدار مفسر جداگانه.',
 
             'skills.technical': 'مهارت‌های فنی',
             'skills.soft': 'مهارت‌های نرم',
