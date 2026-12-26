@@ -980,7 +980,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'exp4.detail1': 'Participated in national and international events as Chief, Assistant and Volunteer Technical Official.',
             'exp4.detail2': 'Ensured fair play and technical compliance across seasonal Triathlon and Duathlon competitions.',
             
-            'edu1.title': 'Bachelor of Software Engineering',
+            'edu1.title': 'Bachelor of Computer - Software Engineering',
             'edu1.institution': 'Islamic Azad University of Tabriz',
             'edu1.date': 'Sep 2023 – Jun 2026',
             'edu1.gpa': 'GPA: 3.70 (16.19 / 20)',
@@ -1106,7 +1106,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'exp4.detail1': 'شرکت در رویدادهای ملی و بین‌المللی به عنوان داور ارشد، دستیار و داوطلب فنی.',
             'exp4.detail2': 'تضمین بازی جوانمردانه و انطباق فنی در مسابقات فصلی سه‌گانه و دوگانه.',
 
-            'edu1.title': 'کارشناسی مهندسی نرم‌افزار',
+            'edu1.title': 'کارشناسی مهندسی کامپیوتر - نرم‌افزار',
             'edu1.institution': 'دانشگاه آزاد اسلامی تبریز',
             'edu1.date': 'سپتامبر ۲۰۲۳ – ژوئن ۲۰۲۶',
             'edu1.gpa': 'معدل: ۳٫۷۰ (۱۶٫۱۹ از ۲۰)',
