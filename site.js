@@ -1228,3 +1228,72 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 });
+
+/* ============================================================
+   PROJECT VIDEOS — PLAY WHEN PROJECTS SECTION IS IN VIEW
+   ============================================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const projectsSection = document.getElementById('projects');
+    const videos = document.querySelectorAll('.project-media video');
+    if (!projectsSection || !videos.length) return;
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // ---- Fallback on load error ----
+    videos.forEach(video => {
+        video.addEventListener('error', () => {
+            video.parentElement.classList.add('no-img');
+        });
+    });
+
+    // ---- Reduced motion: never autoplay ----
+    if (reduceMotion) {
+        videos.forEach(video => {
+            video.pause();
+            video.controls = true;
+            video.removeAttribute('loop');
+        });
+        return;
+    }
+
+    // ---- Play or pause every video together ----
+    const setVideosPlaying = (playing) => {
+        videos.forEach(video => {
+            if (playing) {
+                const p = video.play();
+                if (p && typeof p.catch === 'function') p.catch(() => {});
+            } else {
+                video.pause();
+            }
+        });
+    };
+
+    // ---- Trigger on the #projects section, not individual videos ----
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            setVideosPlaying(entry.isIntersecting);
+        });
+    }, {
+        // Fires the instant any pixel of #projects enters the viewport
+        threshold: 0,
+        rootMargin: '0px'
+    });
+
+    sectionObserver.observe(projectsSection);
+
+    // ---- Pause when the tab is hidden; resume if still on the section ----
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+            videos.forEach(v => v.pause());
+            return;
+        }
+
+        const rect = projectsSection.getBoundingClientRect();
+        const stillVisible = rect.bottom > 0 && rect.top < window.innerHeight;
+
+        if (stillVisible) setVideosPlaying(true);
+    });
+
+});
