@@ -57,7 +57,7 @@
                 <span></span><span></span><span></span>
             </button>
             <button class="lang-toggle" id="langToggle" aria-label="Switch language" title="Switch language">
-                <span class="lang-current">EN</span>
+                <span class="lang-current">English</span>
             </button>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
@@ -209,7 +209,7 @@
 
             <p align="center">
                 <a href="https://skillicons.dev">
-                    <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,python,git,github,visualstudio,blender,premiere,windows&perline=3&theme=dark" />
+                    <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,python,git,github,visualstudio,vscode,blender,premiere,windows,arduino,mysql&perline=3&theme=dark" />
                 </a>
             </p>
     </section>            
@@ -276,8 +276,12 @@
 
                 <!-- 03 · Vehicle Maintenance PWA -->
                 <div class="glass-card project-card">
-                    <div class="project-media">
+                    <div class="project-media"
+                         data-lightbox="images/CarCare.App.webp"
+                         role="button"
+                         tabindex="0">
                         <img src="images/CarCare.App.webp" alt="Vehicle Maintenance PWA screenshot" loading="lazy" onerror="this.parentElement.classList.add('no-img')">
+                        <span class="zoom-badge">Zoom ⤢</span>
                     </div>
                     <h3 data-i18n="proj3.title">Vehicle Maintenance PWA</h3>
                     <p class="project-stack" data-i18n="proj3.stack">C# ASP.NET · SQLite · HTML · CSS · JS</p>
@@ -317,8 +321,12 @@
 
                 <!-- 07 · Calculator -->
                 <div class="glass-card project-card">
-                    <div class="project-media">
-                        <img src="images/projects/calculator.png" alt="Windows Calculator screenshot" loading="lazy" onerror="this.parentElement.classList.add('no-img')">
+                    <div class="project-media"
+                         data-lightbox="images/Calculator.png"
+                         role="button"
+                         tabindex="0">
+                        <img src="images/Calculator.png" alt="Windows Calculator screenshot" loading="lazy" onerror="this.parentElement.classList.add('no-img')">
+                        <span class="zoom-badge">Zoom ⤢</span>
                     </div>
                     <h3 data-i18n="proj7.title">Simple Functional Windows Calculator</h3>
                     <p class="project-stack" data-i18n="proj7.stack">C# · Windows Form Application · .NET</p>
@@ -419,9 +427,10 @@
     <section id="contact" class="section">
         <div class="container">
             <div class="glass-card contact-card">
-                <h2 data-i18n="contact.activities">Activities &amp; Interests</h2>
+                <h2 class="section-title" data-i18n="section.contact">Contact</h2>
+                <h3 data-i18n="contact.activities">Activities &amp; Interests</h3>
                 <p class="activities-text" data-i18n="contact.activitiesText">
-                    Musical instruments player · Sports (Motorcycle riding, Triathlon) · Travel · Animal rights preservation
+                    Musical instruments player · Music Mashup · Sports (Motorcycle riding, Triathlon) · Travel
                 </p>
                 <hr class="contact-divider" />
                 <div class="contact-bottom">
@@ -492,6 +501,20 @@
     <button type="button" class="to-top" id="toTop" aria-label="Back to top">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
     </button>
+
+        <!-- Lightbox (image viewer) -->
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <figure class="lightbox-figure">
+            <img class="lightbox-img" id="lightboxImg" alt="">
+            <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+        </figure>
+    </dialog>
 
     <script src="site.js"></script>
 </body>

@@ -953,7 +953,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'section.education': 'Education',
             'section.projects': 'Projects',
             'section.skills': 'Skills and Languages',
-            'section.contact': 'Activities & Interests',
+            'section.contact': 'Contact',
 
             'exp1.title': 'Software Engineer and Website Development',
             'exp1.company': 'Freelance',
@@ -1079,7 +1079,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'section.education': 'تحصیلات',
             'section.projects': 'پروژه‌ها',
             'section.skills': 'مهارت‌ها و زبان‌ها',
-            'section.contact': 'فعالیت‌ها و علایق',
+            'section.contact': 'تماس',
 
             'exp1.title': 'مهندس نرم‌افزار و توسعه وب‌سایت',
             'exp1.company': 'فریلنس',
@@ -1191,7 +1191,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // 2. Update the toggle label
         if (langLabel) {
-            langLabel.textContent = lang === 'fa' ? 'FA' : 'EN';
+            langLabel.textContent = lang === 'fa' ? 'فارسی' : 'English';
         }
 
         // 3. Swap all translatable text
@@ -1225,6 +1225,68 @@ document.addEventListener('DOMContentLoaded', () => {
         const current = htmlEl.lang === 'fa' ? 'fa' : 'en';
         const next = current === 'fa' ? 'en' : 'fa';
         applyLanguage(next);
+    });
+
+});
+/* ============================================================
+   LIGHTBOX — CLICK TO ZOOM PROJECT IMAGES
+   ============================================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const lightbox = document.getElementById('lightbox');
+    if (!lightbox) return;
+
+    const imgEl = document.getElementById('lightboxImg');
+    const captionEl = document.getElementById('lightboxCaption');
+    const closeBtn = document.getElementById('lightboxClose');
+
+    const closeLightbox = () => {
+        if (lightbox.open) lightbox.close();
+    };
+
+    // Open on click (or Enter/Space for keyboard) of any [data-lightbox]
+    document.querySelectorAll('[data-lightbox]').forEach(trigger => {
+        const open = (e) => {
+            if (e) e.preventDefault();
+
+            const src = trigger.dataset.lightbox;
+            const caption = trigger.dataset.lightboxCaption || '';
+            const cardImg = trigger.querySelector('img');
+
+            imgEl.src = src;
+            imgEl.alt = caption || (cardImg && cardImg.alt) || '';
+            captionEl.textContent = caption;
+
+            lightbox.showModal();
+            document.body.style.overflow = 'hidden';
+        };
+
+        trigger.addEventListener('click', open);
+
+        // Keyboard support for div-based triggers
+        if (trigger.tagName !== 'A' && trigger.tagName !== 'BUTTON') {
+            trigger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    open();
+                }
+            });
+        }
+    });
+
+    // Close button
+    if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+
+    // Click backdrop to close
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+    });
+
+    // Native <dialog> fires 'close' on Esc — restore scroll + clear image
+    lightbox.addEventListener('close', () => {
+        document.body.style.overflow = '';
+        imgEl.src = '';
     });
 
 });
